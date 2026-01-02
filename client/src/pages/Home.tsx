@@ -5,7 +5,7 @@ import { Timeline } from "@/components/Timeline";
 import { ContactForm } from "@/components/ContactForm";
 import { Button } from "@/components/ui/button";
 import { Link as ScrollLink } from "react-scroll";
-import { ArrowRight, Leaf, Sun, Users, HeartHandshake, MapPin, Mail, Phone, ExternalLink } from "lucide-react";
+import { ArrowRight, Leaf, Sun, Users, HeartHandshake, MapPin, Mail, Phone, ExternalLink, Store, Utensils } from "lucide-react";
 
 export default function Home() {
   return (
